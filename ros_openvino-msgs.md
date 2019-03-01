@@ -1,5 +1,3 @@
-# wiki **ros_openvino**
-
 Here are shown custom msgs used in ros_openvino:
 - `Object`
    > see [Object.msg](https://github.com/gbr1/ros_openvino/blob/origin/msg/Object.msg)
