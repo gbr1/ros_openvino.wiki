@@ -49,4 +49,17 @@ Here are shown **ros_openvino** subscribed topics, published topics and paramete
 - `~output_as_box_list` (bool, default: "true")
     > if depth_analysis is true, show results as [ros_openvino/ObjectBoxList](https://github.com/gbr1/ros_openvino/wiki/ros_openvino-msgs) message
 
+### Models
+Models are not mine but crafted by me using OpenVINO model converter.  Models are downloaded using Intel OpenVINO and so are under their licenses.
+<br>
+Parameters used are:
+- `--data_type FP16`
+- `--input_model mobilenet-ssd.caffemodel`
+- `--input proto mobilenet-ssd.prototxt`
+- `--mean_values [127.5,127.5,127.5]`
+- `--scale 255`
+and<br>
+- `--data_type FP32`
+- `--input_model mobilenet-ssd.caffemodel`
+- `--input proto mobilenet-ssd.prototxt`
 
