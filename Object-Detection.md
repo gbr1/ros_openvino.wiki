@@ -52,13 +52,13 @@ Here are shown **ros_openvino** subscribed topics, published topics and paramete
 ### Models
 Models are not mine but crafted by me using OpenVINO model converter.  Models are downloaded using Intel OpenVINO and so are under their licenses.
 <br>
-Parameters used are:
+Parameters used for MYRIAD are:
 - `--data_type FP16`
 - `--input_model mobilenet-ssd.caffemodel`
 - `--input proto mobilenet-ssd.prototxt`
 - `--mean_values [127.5,127.5,127.5]`
 - `--scale 255`
-and<br>
+<br>and for GPU<br>
 - `--data_type FP32`
 - `--input_model mobilenet-ssd.caffemodel`
 - `--input proto mobilenet-ssd.prototxt`
