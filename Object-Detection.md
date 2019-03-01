@@ -1,6 +1,26 @@
-# Wiki **ros_openvino**
-Here are shown **ros_openvino** parameters for **object_detection** node.
+# Wiki **ros_openvino/object_detection**
+Here are shown **ros_openvino** subscribed topics, published topics and parameters for **object_detection** node.
 
+## Subscribed topics
+- `/object_detection/input_image` ([sensor_msgs/Image](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Image.html))
+    > input image for RGB analysis
+- `/object_detection/input_depth` ([sensor_msgs/Image](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Image.html))
+    > input depth for RGBD analysis, **depth_analysis** parameter can disable this subscriber
+- `/object_detection/camera_info` ([sensor_msgs/CameraInfo](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/CameraInfo.html))
+    > input camera correction for RGBD analysis, **depth_analysis** parameter can disable this subscriber
+
+## Published topics
+- `/object_detection/output_image` ([sensor_msgs/Image](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Image.html))
+    > output image, **output_as_image** can disable this publisher
+- `/object_detection/results` ([ros_openvino/Objects]()
+    > object detection results as a list, **output_as_list** can disable this publisher
+- `/object_detection/markers` ([visualization_msgs/MarkerArray](http://docs.ros.org/api/visualization_msgs/html/msg/MarkerArray.html))
+    > object detection results as rviz markers, **output_as_markers** and **output_as_markerslabel** can disable this publisher
+- `/object_detection/box_list` ([ros_openvino/ObjectBoxList]())
+    > object detection results as list of 3D boxes, **output_as_box:list** can disable this publisher
+
+
+## Parameters
 - `~target` (string, default: "MYRIAD")
     > target device `MYRIAD`, `GPU`, `CPU` 
 - `~threshold` (float, default: "0.5")
