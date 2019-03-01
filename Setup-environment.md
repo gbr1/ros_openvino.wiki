@@ -80,6 +80,6 @@ Just suppose here that you have a fresh installation of **Ubuntu 16.04**
 17. To test ros_openvino with Myriad and Realsense type:<br>`roslaunch ros_openvino myriad_demo_realsense`
 18. **Everything is installed!** 💪🔥
 
-_Steps from 2 to 7 are by [Intel OpenVINO installation guide]()_ <br>
-_Steps 9 and 10 are by [ROS installation guide]()_ <br>
+_Steps from 2 to 7 are by [Intel OpenVINO installation guide](https://software.intel.com/en-us/neural-compute-stick/get-started)_ <br>
+_Steps 9 and 10 are by [ROS installation guide](http://wiki.ros.org/kinetic/Installation/Ubuntu)_ <br>
 _Steps from 14 and 16 are by [Intel Realsense Ros wrapper installation guide](https://github.com/IntelRealSense/librealsense/blob/master/doc/distribution_linux.md#installing-the-packages)_ <br>
