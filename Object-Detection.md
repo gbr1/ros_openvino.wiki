@@ -1,4 +1,3 @@
-# Wiki **ros_openvino/object_detection**
 Here are shown **ros_openvino** subscribed topics, published topics and parameters for **object_detection** node.
 
 ## Subscribed topics
