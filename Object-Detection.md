@@ -12,11 +12,11 @@ Here are shown **ros_openvino** subscribed topics, published topics and paramete
 ## Published topics
 - `/object_detection/output_image` ([sensor_msgs/Image](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Image.html))
     > output image, **output_as_image** can disable this publisher
-- `/object_detection/results` ([ros_openvino/Objects]()
+- `/object_detection/results` ([ros_openvino/Objects](https://github.com/gbr1/ros_openvino/wiki/ros_openvino-msgs))
     > object detection results as a list, **output_as_list** can disable this publisher
 - `/object_detection/markers` ([visualization_msgs/MarkerArray](http://docs.ros.org/api/visualization_msgs/html/msg/MarkerArray.html))
     > object detection results as rviz markers, **output_as_markers** and **output_as_markerslabel** can disable this publisher
-- `/object_detection/box_list` ([ros_openvino/ObjectBoxList]())
+- `/object_detection/box_list` ([ros_openvino/ObjectBoxList](https://github.com/gbr1/ros_openvino/wiki/ros_openvino-msgs))
     > object detection results as list of 3D boxes, **output_as_box:list** can disable this publisher
 
 
@@ -36,7 +36,7 @@ Here are shown **ros_openvino** subscribed topics, published topics and paramete
 - `~output_as_image` (bool, default: "true")
     > output as an [sensor_msgs/Image](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Image.html) message.
 - `~output_as_list` (bool, default: "true")
-    > output as a [ros_openvino/Objects]() message
+    > output as a [ros_openvino/Objects](https://github.com/gbr1/ros_openvino/wiki/ros_openvino-msgs) message
 - `~frame_id` (string, default: "/camera_link")
     > frame_id used for all measures
 - `~depth_analysis` (bool, default: "true")
@@ -48,6 +48,6 @@ Here are shown **ros_openvino** subscribed topics, published topics and paramete
 - `~output_markers_lifetime` (float, default: "0.1")
     > if depth_analysis and output_as_markers or output_as_markerslabel are true, set markers lifetime in rviz in seconds
 - `~output_as_box_list` (bool, default: "true")
-    > if depth_analysis is true, show results as [ros_openvino/ObjectBoxList]() message
+    > if depth_analysis is true, show results as [ros_openvino/ObjectBoxList](https://github.com/gbr1/ros_openvino/wiki/ros_openvino-msgs) message
 
 
