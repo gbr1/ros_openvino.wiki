@@ -1,0 +1,33 @@
+# Wiki **ros_openvino**
+Here are shown **ros_openvino** parameters for **object_detection** node.
+
+- `~target` (string, default: "MYRIAD")
+    > target device `MYRIAD`, `GPU`, `CPU` 
+- `~threshold` (float, default: "0.5")
+    > confidence threshold to accept result
+- `~model_network` (string, default: "/opt/intel/computer_vision_sdk/deployment_tools/model_downloader/object_detection/common/mobilenet-ssd/caffe/mobilenet-ssd.xml")
+    > it is path to network model (a .xml file), you can use file in **models** folder
+- `~model_weights` (string, default: "/opt/intel/computer_vision_sdk/deployment_tools/model_downloader/object_detection/common/mobilenet-ssd/caffe/mobilenet-ssd.bin")
+    > it is path to weights for used model (a .bin file), you can use file in **models** folder
+- `~model_labels` (string, default: "/opt/intel/computer_vision_sdk/deployment_tools/model_downloader/object_detection/common/mobilenet-ssd/caffe/mobilenet-ssd.labels")
+    > it is path to a text file containing results labels (a .labels file), you can use file in **models** folder.
+- `~model_colors` (string, default: "")
+    > it is path to a text file containing results colors (a .colors file), you can use file in **models** folder.
+- `~output_as_image` (bool, default: "true")
+    > output as an [sensor_msgs/Image](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Image.html) message.
+- `~output_as_list` (bool, default: "true")
+    > output as a [ros_openvino/Objects]() message
+- `~frame_id` (string, default: "/camera_link")
+    > frame_id used for all measures
+- `~depth_analysis` (bool, default: "true")
+    > enable depth analysis, some subscribers, publisher and parameteres won't be available if this mode is disabled
+- `~output_as_markers` (bool, default: "true")
+    > if depth_analysis is true, show cubes in detected area in rviz as [visualization_msgs/MarkerArray](http://docs.ros.org/api/visualization_msgs/html/msg/MarkerArray.html) message
+- `~output_as_markers` (bool, default: "true")
+    > if depth_analysis is true, show cubes in rviz as [visualization_msgs/MarkerArray](http://docs.ros.org/api/visualization_msgs/html/msg/MarkerArray.html)
+- `~output_markers_lifetime` (float, default: "0.1")
+    > if depth_analysis and output_as_markers or output_as_markerslabel are true, set markers lifetime in rviz in seconds
+- `~output_as_box_list` (bool, default: "true")
+    > if depth_analysis is true, show results as [ros_openvino/ObjectBoxList]() message
+
+
