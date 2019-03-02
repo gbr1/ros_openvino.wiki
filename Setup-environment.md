@@ -28,6 +28,10 @@ Just suppose here that you have a fresh installation of **Ubuntu 16.04**
     - `sudo ./demo_squeezenet_download_convert_run.sh -d MYRIAD`
 6. Demo completed successfully appears so everything is ok.
 7. Setup GPU *(if you don't want GPU just jump to 7)*
+    if you didn't install Myriad do this step else go directly to move in `install_dependencies`
+    - `cd /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/install_prerequisites/`
+    - `sudo ./install_prerequisites.sh`
+    <br>just continue<br>
     - `cd /opt/intel/openvino/install_dependencies/`
     - `sudo ./install_NEO_OCL_driver.sh`
     - `reboot`
