@@ -27,7 +27,7 @@ Just suppose here that you have a fresh installation of **Ubuntu 16.04**
     - `cd /opt/intel/computer_vision_sdk/deployment_tools/demo`
     - `sudo ./demo_squeezenet_download_convert_run.sh -d MYRIAD`
 6. Demo completed successfully appears so everything is ok.
-7. Setup GPU *(if you don't want GPU just jump to 7)*
+7. Setup GPU *(if you don't want GPU just jump to 8)*
     if you didn't install Myriad do this step else go directly to move in `install_dependencies`
     - `cd /opt/intel/computer_vision_sdk/deployment_tools/model_optimizer/install_prerequisites/`
     - `sudo ./install_prerequisites.sh`
@@ -70,7 +70,7 @@ Just suppose here that you have a fresh installation of **Ubuntu 16.04**
     if you have only GPU:
     - `roslaunch ros_openvino gpu_demo_webcam.launch`
     if you have a Myriad device: <br>
-    - `roslaunch ros_openvino myriad_demo_webcam`
+    - `roslaunch ros_openvino myriad_demo_webcam.launch`
 
 14. If you have got a Realsense Depth Camera D415/**D435**/D435i and you need to install it (if haven't got a Realsense D4xx edit demo launcher):
     - `sudo apt-key adv --keyserver keys.gnupg.net --recv-key C8B3A55A6F3EFCDE || sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-key C8B3A55A6F3EFCDE`
