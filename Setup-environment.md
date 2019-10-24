@@ -1,8 +1,10 @@
+Some of following steps can be outdated. <br>
 Just suppose here that you have a fresh installation of **Ubuntu 16.04**
 <br>
 1. Connect Movidius or AiCore and go to Movidius NCS2 get started:<br>
 `https://software.intel.com/en-us/neural-compute-stick/get-started`
-2. Download 2018 R5, 2018 R5.1 or 2019 R1 installation to be sure that this package works correctly.<br>Open Terminal.<br>Take care of following steps:<br>
+2. Download 2018 R5 or newer.<br>
+    Open Terminal.<br>Take care of following steps:<br>
     - `cd ~/Downloads`<br>
     - `tar xvf l_openvino_toolkit_<VERSION>.tgz`<br>
     - `cd l_openvino_toolkit_<VERSION>`<br>
