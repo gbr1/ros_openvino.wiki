@@ -37,7 +37,7 @@ Assuming your ROS workspace is initialized and called "catkin_ws", open terminal
 `echo "source /opt/intel/openvino/bin/setupvars.sh" >> ~/.bashrc` <br>
 `source ~/.bashrc` <br>
 <br>
-Now your environment variables are setted.<br>
+At this point your environment variables are setted.<br>
 <br>
 Type:<br>
 `cd catkin_ws/src` <br>
@@ -50,5 +50,15 @@ Now power-off or restart your computer, it is required to get everything working
 <br>
 
 ## 3. Test
+If you have a realsense camera, plug into your computer, open a terminal and type:<br>
+`roslaunch ros_openvino myriad_demo_realsense.launch`<br>
+<br>
+
+If you have a webcam, test by typing:<br>
+`sudo apt-get install ros-kinetic-usb-cam`<br>
+`roslaunch ros_openvino myriad_demo_webcam.launch`<br>
+<br>
+<br>
+Enjoy!
 
 
