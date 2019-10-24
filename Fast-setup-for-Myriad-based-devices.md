@@ -37,11 +37,18 @@ Assuming your ROS workspace is initialized and called "catkin_ws", open terminal
 `echo "source /opt/intel/openvino/bin/setupvars.sh" >> ~/.bashrc` <br>
 `source ~/.bashrc` <br>
 <br>
-Now your environment variables are setted.
-
-
-
-
+Now your environment variables are setted.<br>
+<br>
+Type:<br>
+`cd catkin_ws/src` <br>
+`git clone https://github.com/gbr1/ros_openvino` <br>
+`cd ..` <br>
+`catkin_make` <br>
+`catkin_make install` <br>
+<br>
+Now power-off or restart your computer, it is required to get everything working.<br>
+<br>
 
 ## 3. Test
+
 
