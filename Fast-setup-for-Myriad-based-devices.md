@@ -54,7 +54,7 @@ If you have a realsense camera, plug into your computer, open a terminal and typ
 `roslaunch ros_openvino myriad_demo_realsense.launch`<br>
 <br>
 
-If you have a webcam, test by typing:<br>
+Or if you have a webcam, test by typing:<br>
 `sudo apt-get install ros-kinetic-usb-cam`<br>
 `roslaunch ros_openvino myriad_demo_webcam.launch`<br>
 <br>
