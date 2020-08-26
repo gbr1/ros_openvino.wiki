@@ -61,5 +61,5 @@ Parameters used for MYRIAD are:
 <br>and for GPU<br>
 - `--data_type FP32`
 - `--input_model mobilenet-ssd.caffemodel`
-- `--input proto mobilenet-ssd.prototxt`
+- `--input_proto mobilenet-ssd.prototxt`
 
